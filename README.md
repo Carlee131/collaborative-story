@@ -1,2 +1,2 @@
 # collaborative-story
-This repository i for practicing the collaborative workflow. 
+This repository is for practicing the collaborative workflow. 
